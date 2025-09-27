@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Billing Pro",
+  "description": "An intuitive billing application for small businesses to create and manage invoices, track customers, and manage products. It features PDF generation, WhatsApp integration, and AI-powered product description suggestions.",
+  "requestFramePermissions": []
+}
